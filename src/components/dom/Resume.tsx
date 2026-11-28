@@ -510,29 +510,50 @@ export default function Resume() {
                   </div>
 
                   <div className="space-y-6">
-                    {/* 1. Google Student Ambassador */}
-                    <a
-                      href="https://www.google.com/search?q=google+student+ambassador+2026+Ashaz+Pathan&ie=UTF-8"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-5 bg-white border border-[#1E1E1E] block hover:border-[#4285F4] hover:shadow-[4px_4px_0px_#4285F4] transition-all cursor-pointer group"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                        <div className="flex items-center gap-2">
-                          <GoogleGIcon className="w-5 h-5" />
-                          <h3 className="font-clash font-bold text-base sm:text-lg uppercase tracking-[0.03em] group-hover:text-[#4285F4] transition-colors">
-                            Google Student Ambassador 2026
-                          </h3>
-                        </div>
-                        <span className="font-mono text-xs font-bold text-[#4285F4] px-2 py-0.5 bg-[#4285F4]/10 border border-[#4285F4]/30 flex items-center gap-1 group-hover:bg-[#4285F4] group-hover:text-white transition-colors">
-                          <span>Ambassador</span>
-                          <ExternalLink className="w-3 h-3" />
-                        </span>
-                      </div>
-                      <p className="font-satoshi text-xs sm:text-sm text-[#444444] leading-relaxed">
-                        Representing Google technologies and AI platforms on campus. Organizing workshops, technical sessions, and facilitating developer growth across modern cloud &amp; ML technologies.
-                      </p>
-                    </a>
+                   {/* 1. Google Student Ambassador */}
+<div
+  onClick={() =>
+    window.open(
+      'https://www.google.com/search?q=google+student+ambassador+2026+Ashaz+Pathan&ie=UTF-8',
+      '_blank',
+      'noopener,noreferrer'
+    )
+  }
+  className="p-5 bg-white border border-[#1E1E1E] block hover:border-[#4285F4] hover:shadow-[4px_4px_0px_#4285F4] transition-all cursor-pointer group"
+>
+  <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+    <div className="flex items-center gap-2">
+      <GoogleGIcon className="w-5 h-5" />
+      <h3 className="font-clash font-bold text-base sm:text-lg uppercase tracking-[0.03em] group-hover:text-[#4285F4] transition-colors">
+        Google Student Ambassador 2026
+      </h3>
+    </div>
+
+    {/* Badges / Action Buttons Container */}
+    <div className="flex flex-wrap items-center gap-2">
+      <span className="font-mono text-xs font-bold text-[#4285F4] px-2 py-0.5 bg-[#4285F4]/10 border border-[#4285F4]/30 flex items-center gap-1 group-hover:bg-[#4285F4] group-hover:text-white transition-colors">
+        <span>Ambassador</span>
+        <ExternalLink className="w-3 h-3" />
+      </span>
+
+      <a
+        href="https://www.linkedin.com/feed/update/urn:li:activity:7532327430414295040/"
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={(e) => e.stopPropagation()}
+        className="font-mono text-xs font-bold text-[#1E1E1E] px-2 py-0.5 bg-[#ECEAE5] border border-[#1E1E1E] hover:bg-[#1E1E1E] hover:text-white transition-colors flex items-center gap-1"
+      >
+        <Award className="w-3 h-3 text-[#DB4A2B]" />
+        <span>View Certificate</span>
+        <ExternalLink className="w-3 h-3" />
+      </a>
+    </div>
+  </div>
+
+  <p className="font-satoshi text-xs sm:text-sm text-[#444444] leading-relaxed">
+    Representing Google technologies and AI platforms on campus. Organizing workshops, technical sessions, and facilitating developer growth across modern cloud &amp; ML technologies.
+  </p>
+</div>
 
                     {/* 2. MAHA-VEER 2026 1st Place */}
                     <div className="p-5 bg-white border border-[#1E1E1E]">
